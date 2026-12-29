@@ -99,6 +99,7 @@
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/2942-find-words-containing-character) |
+| [3498-reverse-degree-of-a-string](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## String Matching
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3498-reverse-degree-of-a-string](https://github.com/amarjinm982-hub/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
 |  |
 | ------- |
